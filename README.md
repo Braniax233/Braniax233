@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/connection-art.svg" alt="Monochrome artwork of two hands reaching towards each other" width="100%" />
+  <img src="./assets/connection-art.mp4" alt="Monochrome artwork of two hands reaching towards each other" width="100%" />
 
   # Braniax233
 
