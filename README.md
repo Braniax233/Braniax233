@@ -1,56 +1,60 @@
-# Braniax233
+<div align="center">
+  <img src="./assets/connection-art.svg" alt="Monochrome artwork of two hands reaching towards each other" width="100%" />
 
-**Software Developer · Backend Engineering · Cloud & AI**
+  # Braniax233
 
-I build software with a focus on the systems behind the interface: APIs, data, application architecture, and the infrastructure that keeps products reliable.
+  **Software Developer · Backend Engineering · Cloud & AI**
 
-I'm interested in understanding problems properly, choosing practical tools, and writing software that is clear to maintain and useful in the real world.
+  Building practical software with an interest in the systems behind it.
+</div>
 
 ---
 
-## Focus
+I work across backend and full-stack development, with a particular interest in APIs, databases, application architecture, and cloud infrastructure.
+
+I enjoy understanding how systems fit together, making deliberate technical choices, and building software that is useful, maintainable, and reliable.
+
+## Areas of interest
 
 - Backend engineering and API design
-- Application architecture and maintainable code
-- Databases and data modelling
+- System design and application architecture
+- Database design and data modelling
 - Cloud infrastructure and deployment
 - Applied AI and connected systems
 
-## Technologies
+## Languages
 
-**Languages**  
-Java · JavaScript · Python · C++
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python,cpp" alt="Java, JavaScript, Python and C++" />
+</p>
 
-**Backend & application development**  
-Spring Boot · Node.js · Express · React
+## Frameworks, platforms and tools
 
-**Data & infrastructure**  
-PostgreSQL · MongoDB · Firebase · AWS · Docker · Linux · Git
-
-*This is a snapshot of tools I have worked with or am actively exploring, not a claim of equal depth in every technology.*
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,react,postgres,mongodb,firebase,aws,docker,git,linux" alt="Spring, Node.js, Express, React, PostgreSQL, MongoDB, Firebase, AWS, Docker, Git and Linux" />
+</p>
 
 ## Selected work
 
-### MediMonitor
+**MediMonitor**  
 An IoT-based remote medical monitoring system exploring connected health devices, real-time vital readings, and patient monitoring workflows.
 
-### VitalWatch
+**VitalWatch**  
 A health monitoring and fitness application combining sensor readings with a web and mobile experience for viewing and understanding health data.
 
-### Braniax-Solution
-A software project under the Braniax name. See the repository for its current implementation and documentation.
-
----
+**Braniax-Solution**  
+Software projects and digital solutions developed under the Braniax name.
 
 ## Approach
 
-I value fundamentals, thoughtful engineering, and learning how systems behave beyond the happy path. I'm especially interested in backend development, system design, and the practical use of cloud and AI technologies.
+I value strong fundamentals, thoughtful engineering, and learning how systems behave beyond the happy path. I'm especially interested in backend development, system design, and the practical use of cloud and AI technologies.
 
 ## Connect
 
-- GitHub: [@Braniax233](https://github.com/Braniax233)
-- Email: [braniax123@gmail.com](mailto:braniax123@gmail.com)
+[GitHub](https://github.com/Braniax233) · [Email](mailto:braniax123@gmail.com)
 
 ---
 
-<sub>Build with intent. Keep learning. Make it work well.</sub>
+<div align="center">
+  <sub>Build with intent. Keep learning. Make it work well.</sub>
+</div>
