@@ -94,6 +94,7 @@ An exploration of personalized learning recommendations using existing datasets 
 
 ## Certifications & Training
 
+- **AWS Certified Cloud Practitioner** · Amazon Web Services (AWS)
 - Artificial Intelligence · IBM SkillsBuild, 2026
 - Cloud Computing · IBM SkillsBuild, 2025
 - Cybersecurity Fundamentals · IBM SkillsBuild, 2025
