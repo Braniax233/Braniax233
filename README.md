@@ -24,7 +24,8 @@ I enjoy understanding how systems fit together, making deliberate technical choi
 - System design and application architecture
 - Database design and data modelling
 - Cloud infrastructure and deployment
-- Applied AI and connected systems
+- Applied AI, IoT, and connected systems
+- Embedded development and microcontroller-based projects
 
 ## Languages
 
@@ -42,6 +43,9 @@ I enjoy understanding how systems fit together, making deliberate technical choi
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/IoT-4A5568?style=for-the-badge&logo=esphome&logoColor=white" alt="Internet of Things" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=222222" alt="Firebase" />
