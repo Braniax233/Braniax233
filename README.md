@@ -3,9 +3,9 @@
 
   # KOFI ABORDO BENYAH
 
-  **Software Developer · Backend Engineering · Cloud & AI**
+  **Software Developer · Backend Engineering · Mobile · Cloud · AI & IoT**
 
-  Building practical software with an interest in the systems behind it.
+  Building practical software across backend services, mobile applications, and connected systems.
 
   <img src="https://komarev.com/ghpvc/?username=Braniax233&style=flat-square&color=8b949e&label=PROFILE+VIEWS" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/Braniax233?style=flat-square&color=8b949e&label=FOLLOWERS" alt="GitHub followers" />
@@ -14,9 +14,9 @@
 
 ---
 
-I work across backend and full-stack development, with a particular interest in APIs, databases, application architecture, and cloud infrastructure.
+Computer Science graduate with practical experience in backend engineering, mobile application development, and full-stack software. I build RESTful services with Java and Spring Boot, cross-platform applications with React Native, and connected solutions using microcontrollers, sensors, and cloud services.
 
-I enjoy understanding how systems fit together, making deliberate technical choices, and building software that is useful, maintainable, and reliable.
+I am interested in the engineering behind reliable systems: API design, data modelling, application architecture, real-time communication, and the practical use of AI and IoT.
 
 ## Areas of interest
 
@@ -55,16 +55,57 @@ I enjoy understanding how systems fit together, making deliberate technical choi
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=222222" alt="Linux" />
 </p>
 
+## Experience
+
+**Backend Engineering Intern · Inovalink**  
+*January 2025 – Present*
+- Develop backend services for an Inventory Management System using Java and Spring Boot.
+- Design RESTful APIs and implement business logic for product tracking, stock updates, and data operations.
+- Work with database integration and a cross-functional development team.
+
+**Web Development Intern · All-Time Group Company**  
+*September 2024 – December 2024*
+- Developed a responsive corporate website using HTML, CSS, and JavaScript.
+- Worked with the IT team to integrate dynamic content and improve user experience.
+
 ## Selected work
 
-**MediMonitor**  
-An IoT-based remote medical monitoring system exploring connected health devices, real-time vital readings, and patient monitoring workflows.
+**MediMonitor · IoT Remote Medical Monitoring**  
+An IoT-based health monitoring system using ESP8266, MAX30102, and GY-906 sensors, with Firebase Realtime Database integration for transmitting and viewing patient readings.
 
-**VitalWatch**  
-A health monitoring and fitness application combining sensor readings with a web and mobile experience for viewing and understanding health data.
+**VitalWatch · Health Monitoring Application**  
+A hardware-software health monitoring project using Arduino and MAX30100 to collect heart-rate and SpO₂ readings, with a React Native interface for visualisation.
 
-**Braniax-Solution**  
-Software projects and digital solutions developed under the Braniax name.
+**Ghreena · Recycling Management App**  
+A React Native application promoting environmental sustainability through recycling tips, recyclable tracking, and community features.
+
+**Wexy · Real-Time Messaging App**  
+A React Native messaging application using Socket.IO for real-time communication.
+
+**StudySync · Study Management Platform**  
+A web platform for organizing learning resources, tracking progress, and exploring AI-assisted recommendations, calendar events, and bookmarks.
+
+**Knewton AI Integration · Adaptive Learning Prototype**  
+An exploration of personalized learning recommendations using existing datasets and user activity.
+
+## Education
+
+**BSc. Computer Science** · Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana · 2023–2026
+
+## Certifications & Training
+
+- Artificial Intelligence · IBM SkillsBuild, 2026
+- Cloud Computing · IBM SkillsBuild, 2025
+- Cybersecurity Fundamentals · IBM SkillsBuild, 2025
+- Introduction to Artificial Intelligence · Coursera, 2024
+- Mobile Application Development · Coursera, 2024
+- Web Development · W3Schools, 2023
+
+## Recognition
+
+**Best IT Student** · Ghana Secondary Technical School (GSTS), 2021
+
+**Project Manager, VitalWatch** · College of Science, KNUST · May–September 2025
 
 ## GitHub activity
 
